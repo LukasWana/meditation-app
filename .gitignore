@@ -236,3 +236,20 @@ users.json
 # Temp/dev artifacts
 gradle-build.err
 test-storage.mjs
+
+# Lokální ladicí a dočasné soubory
+logs.txt
+firebase-test-results-*.json
+dev-dist/
+gemini-superpowers/
+workprojectsgemini-superpowers/
+.claude/settings.local.json
+/debug-audio-loading.js
+/debug-firebase-structure.js
+/debug-metadata-loading.html
+/diagnose-audio-loading.js
+/test-download-url.js
+/test-firebase-storage-fixed.js
+/test-audio-loading.html
+/test-audio-loading-current.html
+/verify-language-filtering.js
